@@ -1,6 +1,6 @@
 ## Listener
 
-To listen for Discord events, KUtils leverages the Guava EventBus. To listen to an event, use the `@Subscribe` annotation.
+To listen for Discord events, DiscordKt leverages the Guava EventBus. To listen to an event, use the `@Subscribe` annotation.
 You can annotate *any* function in *any* class that accepts the event you want to listen to.
 
 ```kotlin

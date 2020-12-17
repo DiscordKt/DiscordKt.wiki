@@ -30,10 +30,10 @@ This DSL uses co-routines to prompt for values in "real time" as the conversatio
 ### Creating a conversation
 
 To declare a conversation, first start with extending your class from `Conversation`.
-This is what KUtils is looking for when deciding what is and isn't a conversation.
+This is what DiscordKt is looking for when deciding what is and isn't a conversation.
 
 Next, create your conversation function and annotate it with `@Start` and use the `conversation` block to build your steps.
-This is how KUtils knows which function to call when you want to start your conversation.
+This is how DiscordKt knows which function to call when you want to start your conversation.
 
 ### Getting your input
 
@@ -46,7 +46,7 @@ These blocks accept an `ArgumentType`, just like a command. This is the type of 
 ### Starting a conversation
 
 To start conversations, we make use of the `ConversationService`. 
-This [service](annotations/Services) is injected into KUtils on startup, so you just need to request it. 
+This [service](annotations/Services) is injected into DiscordKt on startup, so you just need to request it. 
 Once you have the service, you call `ConversationService#startConversation<T>(user: User, vararg arguments: Any)` where `T` is your conversation type. 
 
 You can see an example of that here:

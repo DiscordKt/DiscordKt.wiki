@@ -1,6 +1,6 @@
 ## KConfiguration
 
-The KConfiguration is the KUtils configuration object. It is initialized inside the `configure` block within `startBot`. Below is a list of its fields and their purpose:
+The KConfiguration is the DiscordKt configuration object. It is initialized inside the `configure` block within `startBot`. Below is a list of its fields and their purpose:
 ```kotlin
 data class KConfiguration(
     var prefix: String = "+",

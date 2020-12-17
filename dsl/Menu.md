@@ -1,6 +1,6 @@
 ## Menu
 
-Menus expand on the [embed functionality](dsl/Embed) already in KUtils by adding pagination. This allows you to have one message represent multiple pages of content. Declaring a menu is easy - just add some embeds. You can add as many embeds as you want, and KUtils does the rest.
+Menus expand on the [embed functionality](dsl/Embed) already in DiscordKt by adding pagination. This allows you to have one message represent multiple pages of content. Declaring a menu is easy - just add some embeds. You can add as many embeds as you want, and DiscordKt does the rest.
 
 ### Creating a menu
 

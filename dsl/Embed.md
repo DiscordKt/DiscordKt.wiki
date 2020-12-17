@@ -1,6 +1,6 @@
 ## Embeds
 
-To create embeds using KUtils, you are provided with the `embed` builder. This provides a set of properties, as well as several type-safe builders.
+To create embeds using DiscordKt, you are provided with the `embed` builder. This provides a set of properties, as well as several type-safe builders.
 
 Here is an example embed:
 

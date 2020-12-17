@@ -1,13 +1,13 @@
 ## Provided Arguments
 
-Below is a list of arguments provided by KUtils out of the box. These are written to satisfy the most commonly needed arguments when creating a Discord bot. As such, this list is subject to change over time.
+Below is a list of arguments provided by DiscordKt out of the box. These are written to satisfy the most commonly needed arguments when creating a Discord bot. As such, this list is subject to change over time.
 
  - **BooleanArg** - Accepts a (case insensitive) boolean argument - `true` and `false` by default, but can be modified.
  - **CategoryArg** - Accepts a category by ID or by name.
  - **CharArg** - Accepts a single character.
  - **ChoiceArg** - Accepts a choice from a list of choices provided. 
 e.g. `ChoiceArg("BestLetter", "A", "B", "C")` note: the first arg in every ArgumentType is always the `name`.
- - **CommandArg** - Accepts a KUtils command.
+ - **CommandArg** - Accepts a DiscordKt command.
  - **DoubleArg** - Accepts a Double value.
  - **EitherArg** - Accepts either the left OR the right arg. e.g `expect(UserArg or TextChannelArg)` returns `Either<User, TextChannel>`
  - **FileArg**  - Accepts a file as an attachment.
